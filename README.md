@@ -119,3 +119,7 @@ This sample application:
 - Assumes testnet usage only
 - Handles secrets via environment variables
 - Is not intended for production use without modification
+
+- ## Direito de Uso
+-
+- ControlOnBoard 
