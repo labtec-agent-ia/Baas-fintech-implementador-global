@@ -1,4 +1,4 @@
-# Arc Fintech Starter App
+# Fintech Starter App
 
 Modern multi-chain treasury management system. This sample application uses Next.js, Supabase, and Circle Developer Controlled Wallets, Circle Gateway and Circle Bridge Kit with Forwarding Service to demonstrate a multi-chain treasury management system with bridge capabilities.
 
